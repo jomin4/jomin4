@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/server-room-banner.svg" width="100%" alt="Illustration of a server room with server racks and monitoring screens">
+  <img src="assets/claude-hub-banner.svg" width="100%" alt="A central hub labeled Claude connected to nine fields: AI and ML, backend, frontend, mobile, data, cloud, security, systems and game">
 </p>
 
 ## About
