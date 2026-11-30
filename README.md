@@ -2,6 +2,12 @@
   <img src="assets/server-room-banner.svg" width="100%" alt="Illustration of a server room with server racks and monitoring screens">
 </p>
 
+## About me
+
+Hi, I'm Jo Minseok. I'm building a career in cloud and security engineering.
+
+I served as an information security specialist in the Republic of Korea Army, where I worked with Linux systems, infrastructure and security. I study computer science at Korea National Open University, and I keep learning by building projects, joining hackathons and contributing to open source.
+
 ## Tech stack
 
 **Cloud and infrastructure**
