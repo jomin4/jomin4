@@ -80,7 +80,7 @@ I served as an information security specialist in the Republic of Korea Army, wo
 
 **Problem solving**
 
-![Baekjoon](https://img.shields.io/badge/Baekjoon-0076C0?style=flat-square)
+[![Baekjoon](https://img.shields.io/badge/Baekjoon-0076C0?style=flat-square)](https://www.acmicpc.net/user/jmseoks)
 ![Programmers](https://img.shields.io/badge/Programmers-1E2A3C?style=flat-square)
 
 ## Projects
@@ -134,3 +134,9 @@ More projects, hackathon entries and experiments.
 </td>
 </tr>
 </table>
+
+## Coding test
+
+[![solved.ac profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jmseoks)](https://solved.ac/profile/jmseoks)
+
+[Baekjoon profile →](https://www.acmicpc.net/user/jmseoks)
