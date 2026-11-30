@@ -2,7 +2,7 @@
   <img src="assets/server-room-banner.svg" width="100%" alt="Illustration of a server room with server racks and monitoring screens">
 </p>
 
-## About me
+## About
 
 Hi, I'm Jo Minseok. I'm building a career in cloud and security engineering.
 
