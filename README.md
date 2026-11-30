@@ -135,6 +135,16 @@ More projects, hackathon entries and experiments.
 </tr>
 </table>
 
+## Channels
+
+| Field | Channels |
+|---|---|
+| AI and ML | [![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/jomin4) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/jomin4) |
+| Security | ![Dreamhack](https://img.shields.io/badge/Dreamhack-4A3AFF?style=flat-square) ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white) |
+| Coding test | [![Baekjoon](https://img.shields.io/badge/Baekjoon-0076C0?style=flat-square)](https://www.acmicpc.net/user/jmseoks) [![solved.ac](https://img.shields.io/badge/solved.ac-17CE3A?style=flat-square)](https://solved.ac/profile/jmseoks) |
+| Writing | [![Tistory](https://img.shields.io/badge/Tistory-EB531F?style=flat-square&logo=tistory&logoColor=white)](https://mynews05058.tistory.com/) |
+| Video | [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@JODEV-h8w) |
+
 ## Coding test
 
 [![solved.ac profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=jmseoks)](https://solved.ac/profile/jmseoks)
