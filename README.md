@@ -73,3 +73,55 @@ I served as an information security specialist in the Republic of Korea Army, wo
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 · Project name
+
+<sub>CATEGORY · TYPE</sub><br>
+One-line description of what the project does and how it was built.
+
+![Tag](https://img.shields.io/badge/Tag-1F5C6B?style=flat-square)
+![Tag](https://img.shields.io/badge/Tag-17375E?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 · Project name
+
+<sub>CATEGORY · TYPE</sub><br>
+One-line description of what the project does and how it was built.
+
+![Tag](https://img.shields.io/badge/Tag-1F5C6B?style=flat-square)
+![Tag](https://img.shields.io/badge/Tag-17375E?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 · Project name
+
+<sub>CATEGORY · TYPE</sub><br>
+One-line description of what the project does and how it was built.
+
+![Tag](https://img.shields.io/badge/Tag-1F5C6B?style=flat-square)
+![Tag](https://img.shields.io/badge/Tag-17375E?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### Explore more
+
+<sub>ALL PROJECTS</sub><br>
+More projects, hackathon entries and experiments.
+
+[All repositories →](https://github.com/jomin4?tab=repositories)
+
+</td>
+</tr>
+</table>
